@@ -2,7 +2,7 @@
 
 Designed and built an isolated Active Directory environment to map identity attack paths, test credential-abuse techniques, collect endpoint telemetry, and develop defensive recommendations. The project combines Windows domain administration, BloodHound graph analysis, BadBlood-generated misconfigurations, Sysmon, Elastic, and controlled offensive testing.
 
-> All activity was performed in a personally controlled lab. Credentials, hashes, student identifiers, and original course materials are intentionally excluded.
+> All activity was performed in a personally controlled lab. Credentials, hashes, and private information intentionally excluded.
 
 ## Project highlights
 
