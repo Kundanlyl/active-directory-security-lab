@@ -7,9 +7,8 @@ The repository intentionally excludes:
 - reusable passwords and credential hashes;
 - malware or payload files;
 - raw SharpHound datasets;
-- personally identifying school records;
 - instructions designed to facilitate unauthorized access;
-- original assignment prompts or third-party course content.
+- unauthorized or third-party content.
 
 The screenshots contain only synthetic lab identities, private lab addresses, and non-production hostnames.
 
